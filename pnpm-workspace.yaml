@@ -1,2 +1,4 @@
+minimumReleaseAgeExclude:
+  - undici@8.14.1
 overrides:
   terabox-node: 'link:'
