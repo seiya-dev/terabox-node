@@ -97,10 +97,8 @@ async function showAccountInfo(app){
     }
     
     if(app.params.is_vip){
-        const acc_data = await app.userMembership();
-        
-        const vip_end_time = acc_data.data.member_info.vip_end_time * 1000;
-        const vip_left_time = Math.floor(acc_data.data.member_info.vip_left_time / (24*60*60));
+        const vip_end_time = membership.data.member_info.vip_end_time * 1000;
+        const vip_left_time = Math.floor(membership.data.member_info.vip_left_time / (24*60*60));
         
         const vip_end_date = dateFormat(vip_end_time, 'UTC:yyyy-mm-dd');
         console.info('[INFO] VIP: Expire on', vip_end_date, '/', vip_left_time, 'days left'); 
